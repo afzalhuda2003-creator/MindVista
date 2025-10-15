@@ -1,0 +1,12 @@
+.profileContainer {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  margin-top: 0.25rem;
+}
